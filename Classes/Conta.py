@@ -35,7 +35,7 @@ class Conta:
 
 	def consultar_saldo(self):
 		print(f"Numero da conta: {self.numero}")
-		print(f"Saldo atual: R$ {self.saldo:.2f}")
+		print(f"Saldo atual: R$ {self.saldo:10.2f}")
 			
 	
 
